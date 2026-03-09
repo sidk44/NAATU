@@ -1,0 +1,16 @@
+{
+  "name": "naatu-dance",
+  "version": "1.0.0",
+  "description": "Stickman dances to your mic — pure client-side PWA",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "serve": "npx serve dist"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}

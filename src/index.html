@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="description" content="Stickman dances to your music — tap to vibe" />
+  <title>NAATU</title>
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🕺</text></svg>" />
+  <link rel="apple-touch-icon" href="/icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="app">
+    <canvas id="stage" aria-label="Dancing stickman animation synced to audio"></canvas>
+
+    <!-- Controls pinned to top, never overlaps canvas center -->
+    <header id="controls">
+      <button id="btn-dance" type="button" aria-live="polite">
+        <span id="btn-label">TAP TO DANCE</span>
+      </button>
+      <button id="btn-crowd" type="button" title="Toggle crowd mode" aria-label="Toggle crowd mode">
+        <span id="crowd-icon">1</span>
+      </button>
+    </header>
+
+    <p id="status" class="sr-only" aria-live="assertive"></p>
+
+    <!-- HUD pinned to bottom -->
+    <footer id="hud">
+      <span id="bpm-display">-- BPM</span>
+      <span id="style-display">--</span>
+      <span id="genre-display">WAITING</span>
+    </footer>
+
+    <p id="privacy-note">No audio recorded or sent.</p>
+  </div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

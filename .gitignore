@@ -1,0 +1,43 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+
+# Vite / build artifacts
+dist/
+.dist/
+out/
+build/
+.vite/
+
+# Local env
+.env
+.env.local
+.env.*.local
+
+# Logs & caches
+logs/
+*.log
+.cache/
+coverage/
+*.lcov
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.sublime-workspace
+*.swp
+
+# Packages / archives
+*.tgz
+
+# Certificates / keys
+*.pem
+*.key
+*.crt
